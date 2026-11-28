@@ -1,1 +1,43 @@
-<h1>ReleaseFlow Changelog v1</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReleaseFlow — Product Changelog</title>
+  <style>
+    * { box-sizing:border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin:0; background:#0b0f19; color:#f8fafc; min-height:100vh; display:flex; justify-content:center; padding:48px 20px; }
+    .container { max-width:740px; width:100%; }
+    .badge-top { display:inline-block; padding:5px 12px; border-radius:999px; background:rgba(139,92,246,0.16); color:#c4b5fd; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; margin-bottom:10px; }
+    h1 { font-size:32px; margin:0 0 8px; }
+    .sub { color:#94a3b8; font-size:14px; margin:0 0 32px; }
+    .release { padding:22px 24px; border-radius:18px; background:rgba(255,255,255,0.035); border:1px solid rgba(255,255,255,0.09); margin-bottom:16px; }
+    .meta { display:flex; align-items:center; gap:10px; margin-bottom:10px; }
+    .ver { font-weight:700; font-size:16px; color:#fff; }
+    .tag { font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px; }
+    .feat { background:rgba(56,189,248,0.15); color:#7dd3fc; }
+    .sec { background:rgba(16,185,129,0.15); color:#6ee7b7; }
+    .perf { background:rgba(245,158,11,0.15); color:#fcd34d; }
+    p { margin:0; color:#cbd5e1; font-size:14px; line-height:1.6; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge-top">Deployed via VoxAgent Cloud Engine</div>
+    <h1>ReleaseFlow Changelog</h1>
+    <p class="sub">Automated release notes pushed from local code to production</p>
+    <div class="release">
+      <div class="meta"><span class="ver">v2.4.0 — Cloud Deploy Engine</span><span class="tag feat">Feature</span></div>
+      <p>One-prompt deployments to Vercel, Render, and Netlify with encrypted environment variable sync and live HTTP health verification.</p>
+    </div>
+    <div class="release">
+      <div class="meta"><span class="ver">v2.3.0 — Secret Shield Guard</span><span class="tag sec">Security</span></div>
+      <p>Automatic interception of .env, private keys, and credentials before any code reaches GitHub, paired with automatic .gitignore protection.</p>
+    </div>
+    <div class="release">
+      <div class="meta"><span class="ver">v2.2.0 — AI Commit &amp; PR Synthesizer</span><span class="tag perf">Productivity</span></div>
+      <p>Diff-aware Conventional Commit messages, automatic upstream branch tracking, and Markdown Pull Request generation in seconds.</p>
+    </div>
+  </div>
+</body>
+</html>
